@@ -38,4 +38,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.3-9](episodes/ep3-9/) | ATP는 왜 세포에서 가장 많이 쓰는 화폐일까? | 3장 3.3 활성운반체와 생합성 | 2026-11-28 | [보기](https://www.instagram.com/p/DgT0SIWjwQ3/) |
 | [EP.3-10](episodes/ep3-10/) | 세포 속 전자는 누가 배달할까? | 3장 3.3 활성운반체와 생합성 | 2026-11-29 | [보기](https://www.instagram.com/p/DgUkYkqDw-3/) |
 | [EP.3-11](episodes/ep3-11/) | DNA·단백질 같은 거대분자, 무슨 힘으로 이어 붙일까? | 3장 3.3 활성운반체와 생합성 | 2026-11-29 | [보기](https://www.instagram.com/p/DgWZH3vkt1T/) |
+| [EP.4-1](episodes/ep4-1/) | 세포의 일꾼 단백질은 무엇으로 만들어졌을까? | 4장 4.1 단백질의 모양과 구조 | 2026-11-30 | [보기](https://www.instagram.com/p/DgXJLSPk7nk/) |
 <!-- EPISODES -->
