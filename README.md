@@ -37,4 +37,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.3-8](episodes/ep3-8/) | 개구리 근육을 움직인 진짜 연료는 무엇이었을까? | 3장 3.3 활성운반체와 생합성 | 2026-11-28 | [보기](https://www.instagram.com/p/DgR_kcYj47k/) |
 | [EP.3-9](episodes/ep3-9/) | ATP는 왜 세포에서 가장 많이 쓰는 화폐일까? | 3장 3.3 활성운반체와 생합성 | 2026-11-28 | [보기](https://www.instagram.com/p/DgT0SIWjwQ3/) |
 | [EP.3-10](episodes/ep3-10/) | 세포 속 전자는 누가 배달할까? | 3장 3.3 활성운반체와 생합성 | 2026-11-29 | [보기](https://www.instagram.com/p/DgUkYkqDw-3/) |
+| [EP.3-11](episodes/ep3-11/) | DNA·단백질 같은 거대분자, 무슨 힘으로 이어 붙일까? | 3장 3.3 활성운반체와 생합성 | 2026-11-29 | [보기](https://www.instagram.com/p/DgWZH3vkt1T/) |
 <!-- EPISODES -->
