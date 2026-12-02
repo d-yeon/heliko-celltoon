@@ -41,4 +41,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.4-1](episodes/ep4-1/) | 세포의 일꾼 단백질은 무엇으로 만들어졌을까? | 4장 4.1 단백질의 모양과 구조 | 2026-11-30 | [보기](https://www.instagram.com/p/DgXJLSPk7nk/) |
 | [EP.4-2](episodes/ep4-2/) | 아미노산 사슬은 어떻게 딱 한 모양으로 접힐까? | 4장 4.1 단백질의 모양과 구조 | 2026-11-30 | [보기](https://www.instagram.com/p/DgY96cqj-bO/) |
 | [EP.4-3](episodes/ep4-3/) | 단백질 속 나선과 병풍은 어떻게 만들어질까? | 4장 4.1 단백질의 모양과 구조 | 2026-12-01 | [보기](https://www.instagram.com/p/DgZuJ-Ijw1Z/) |
+| [EP.4-4](episodes/ep4-4/) | 잘못 접힌 단백질은 왜 병을 일으킬까? | 4장 4.1 단백질의 모양과 구조 | 2026-12-01 | [보기](https://www.instagram.com/p/DgbitRmD27B/) |
 <!-- EPISODES -->
