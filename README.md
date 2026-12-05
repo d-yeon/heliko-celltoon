@@ -47,4 +47,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.4-7](episodes/ep4-7/) | 효소는 어떻게 반응을 수백만 배 빠르게 할까? | 4장 4.2 단백질의 기능 | 2026-12-03 | [보기](https://www.instagram.com/p/Dge3jwcD4G6/) |
 | [EP.4-8](episodes/ep4-8/) | 세포는 효소를 언제 켜고 끌까? | 4장 4.3 단백질의 기능 조절 | 2026-12-03 | [보기](https://www.instagram.com/p/DggsSvYj8N6/) |
 | [EP.4-9](episodes/ep4-9/) | 단백질은 어떻게 한 방향으로 걸을까? | 4장 4.3 단백질의 기능 조절 | 2026-12-04 | [보기](https://www.instagram.com/p/DghcWvaj9fc/) |
+| [EP.4-10](episodes/ep4-10/) | 수천 가지가 섞인 세포, 단백질 하나만 어떻게 골라낼까? | 4장 4.4 단백질의 연구 방법 | 2026-12-04 | [보기](https://www.instagram.com/p/DgjRHStD5p_/) |
 <!-- EPISODES -->
