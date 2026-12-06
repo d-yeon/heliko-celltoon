@@ -49,4 +49,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.4-9](episodes/ep4-9/) | 단백질은 어떻게 한 방향으로 걸을까? | 4장 4.3 단백질의 기능 조절 | 2026-12-04 | [보기](https://www.instagram.com/p/DghcWvaj9fc/) |
 | [EP.4-10](episodes/ep4-10/) | 수천 가지가 섞인 세포, 단백질 하나만 어떻게 골라낼까? | 4장 4.4 단백질의 연구 방법 | 2026-12-04 | [보기](https://www.instagram.com/p/DgjRHStD5p_/) |
 | [EP.4-11](episodes/ep4-11/) | 꺼낸 단백질, 서열과 모양은 어떻게 읽어 낼까? | 4장 4.4 단백질의 연구 방법 | 2026-12-05 | [보기](https://www.instagram.com/p/DgkBJP6jz1O/) |
+| [EP.4-12](episodes/ep4-12/) | 효소의 속도를 재면 어떻게 약이 될까? | 4장 4.4 단백질의 연구 방법 | 2026-12-05 | [보기](https://www.instagram.com/p/Dgl14paj5cK/) |
 <!-- EPISODES -->
