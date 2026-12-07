@@ -51,4 +51,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.4-11](episodes/ep4-11/) | 꺼낸 단백질, 서열과 모양은 어떻게 읽어 낼까? | 4장 4.4 단백질의 연구 방법 | 2026-12-05 | [보기](https://www.instagram.com/p/DgkBJP6jz1O/) |
 | [EP.4-12](episodes/ep4-12/) | 효소의 속도를 재면 어떻게 약이 될까? | 4장 4.4 단백질의 연구 방법 | 2026-12-05 | [보기](https://www.instagram.com/p/Dgl14paj5cK/) |
 | [EP.5-1](episodes/ep5-1/) | 유전 정보를 담은 DNA는 어떻게 생겼을까? | 5장 5.1 DNA의 구조 | 2026-12-06 | [보기](https://www.instagram.com/p/Dgml9mfD-XD/) |
+| [EP.5-2](episodes/ep5-2/) | 네 글자로 쓴 2 m짜리 DNA, 세포는 어떻게 담아 둘까? | 5장 5.1~5.2 DNA의 구조 · 진핵생물의 염색체 구조 | 2026-12-06 | [보기](https://www.instagram.com/p/DgoarHHD1wT/) |
 <!-- EPISODES -->
