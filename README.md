@@ -53,4 +53,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.5-1](episodes/ep5-1/) | 유전 정보를 담은 DNA는 어떻게 생겼을까? | 5장 5.1 DNA의 구조 | 2026-12-06 | [보기](https://www.instagram.com/p/Dgml9mfD-XD/) |
 | [EP.5-2](episodes/ep5-2/) | 네 글자로 쓴 2 m짜리 DNA, 세포는 어떻게 담아 둘까? | 5장 5.1~5.2 DNA의 구조 · 진핵생물의 염색체 구조 | 2026-12-06 | [보기](https://www.instagram.com/p/DgoarHHD1wT/) |
 | [EP.5-3](episodes/ep5-3/) | 유전체가 크면 유전자도 많을까? | 5장 5.2 진핵생물의 염색체 구조 | 2026-12-07 | [보기](https://www.instagram.com/p/DgpKwqNj21g/) |
+| [EP.5-4](episodes/ep5-4/) | 간기 염색체는 핵 안에서 뒤죽박죽 엉켜 있을까? | 5장 5.2 진핵생물의 염색체 구조 | 2026-12-07 | [보기](https://www.instagram.com/p/Dgq_egAD6pw/) |
 <!-- EPISODES -->
