@@ -55,4 +55,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.5-3](episodes/ep5-3/) | 유전체가 크면 유전자도 많을까? | 5장 5.2 진핵생물의 염색체 구조 | 2026-12-07 | [보기](https://www.instagram.com/p/DgpKwqNj21g/) |
 | [EP.5-4](episodes/ep5-4/) | 간기 염색체는 핵 안에서 뒤죽박죽 엉켜 있을까? | 5장 5.2 진핵생물의 염색체 구조 | 2026-12-07 | [보기](https://www.instagram.com/p/Dgq_egAD6pw/) |
 | [EP.5-5](episodes/ep5-5/) | DNA의 첫 포장 단위, 뉴클레오솜은 뭘까? | 5장 5.2 진핵생물의 염색체 구조 | 2026-12-08 | [보기](https://www.instagram.com/p/Dgrvk2RDyaH/) |
+| [EP.5-6](episodes/ep5-6/) | 구슬 목걸이 다음엔, 고리를 어떻게 만들까? | 5장 5.2 진핵생물의 염색체 구조 | 2026-12-08 | [보기](https://www.instagram.com/p/DgtkPddFPor/) |
 <!-- EPISODES -->
