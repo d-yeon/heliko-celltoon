@@ -57,4 +57,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.5-5](episodes/ep5-5/) | DNA의 첫 포장 단위, 뉴클레오솜은 뭘까? | 5장 5.2 진핵생물의 염색체 구조 | 2026-12-08 | [보기](https://www.instagram.com/p/Dgrvk2RDyaH/) |
 | [EP.5-6](episodes/ep5-6/) | 구슬 목걸이 다음엔, 고리를 어떻게 만들까? | 5장 5.2 진핵생물의 염색체 구조 | 2026-12-08 | [보기](https://www.instagram.com/p/DgtkPddFPor/) |
 | [EP.5-7](episodes/ep5-7/) | 꽁꽁 싸맨 DNA, 필요한 곳만 어떻게 풀까? | 5장 5.3 염색체 구조의 조절 | 2026-12-09 | [보기](https://www.instagram.com/p/DguUVNTjz0y/) |
+| [EP.5-8](episodes/ep5-8/) | 꺼진 염색질은 어떻게 이웃으로 번져 나갈까? | 5장 5.3 염색체 구조의 조절 | 2026-12-09 | [보기](https://www.instagram.com/p/DgwJD_mD54a/) |
 <!-- EPISODES -->
