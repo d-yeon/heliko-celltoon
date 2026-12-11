@@ -60,4 +60,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.5-8](episodes/ep5-8/) | 꺼진 염색질은 어떻게 이웃으로 번져 나갈까? | 5장 5.3 염색체 구조의 조절 | 2026-12-09 | [보기](https://www.instagram.com/p/DgwJD_mD54a/) |
 | [EP.5-9](episodes/ep5-9/) | X 염색체 둘 중 하나는 왜, 어떻게 꺼질까? | 5장 5.3 염색체 구조의 조절 | 2026-12-10 | [보기](https://www.instagram.com/p/Dgw5VqNklUM/) |
 | [EP.5-10](episodes/ep5-10/) | 유전 물질이 단백질이 아니라 DNA라는 건 어떻게 알았을까? | 5장 어떻게 알았을까: 유전자는 DNA로 구성된다 | 2026-12-10 | [보기](https://www.instagram.com/p/Dgyt6y5j0lX/) |
+| [EP.6-1](episodes/ep6-1/) | DNA는 어떻게 똑같이 복사될까? | 6장 6.1 DNA 복제 | 2026-12-11 | [보기](https://www.instagram.com/p/Dgzd-zNj3l4/) |
 <!-- EPISODES -->
