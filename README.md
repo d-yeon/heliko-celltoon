@@ -63,4 +63,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.6-1](episodes/ep6-1/) | DNA는 어떻게 똑같이 복사될까? | 6장 6.1 DNA 복제 | 2026-12-11 | [보기](https://www.instagram.com/p/Dgzd-zNj3l4/) |
 | [EP.6-2](episodes/ep6-2/) | DNA가 반씩 복사된다는 건 어떻게 알았을까? | 6장 어떻게 알았을까: DNA 복제의 본질 | 2026-12-11 | [보기](https://www.instagram.com/p/Dg1SoTgj-6p/) |
 | [EP.6-3](episodes/ep6-3/) | DNA 복사는 어디서, 어떻게 진행될까? | 6장 6.1 DNA 복제 | 2026-12-12 | [보기](https://www.instagram.com/p/Dg2CtCbj8Hh/) |
+| [EP.6-4](episodes/ep6-4/) | 반대 방향 가닥은 어떻게 복사할까? | 6장 6.1 DNA 복제 | 2026-12-12 | [보기](https://www.instagram.com/p/Dg33cXLEh0w/) |
 <!-- EPISODES -->
