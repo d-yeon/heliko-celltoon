@@ -66,4 +66,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.6-4](episodes/ep6-4/) | 반대 방향 가닥은 어떻게 복사할까? | 6장 6.1 DNA 복제 | 2026-12-12 | [보기](https://www.instagram.com/p/Dg33cXLEh0w/) |
 | [EP.6-5](episodes/ep6-5/) | 새 가닥의 첫걸음은 누가 뗄까? | 6장 6.1 DNA 복제 | 2026-12-13 | [보기](https://www.instagram.com/p/Dg4nhQZj7XY/) |
 | [EP.6-6](episodes/ep6-6/) | DNA를 여는 '재봉틀' 팀원은 누구일까? | 6장 6.1 DNA 복제 | 2026-12-13 | [보기](https://www.instagram.com/p/Dg6cOe9GN82/) |
+| [EP.6-7](episodes/ep6-7/) | 염색체의 끝은 어떻게 복사할까? | 6장 6.1 DNA 복제 | 2026-12-14 | [보기](https://www.instagram.com/p/Dg7MUOnGJYJ/) |
 <!-- EPISODES -->
