@@ -69,4 +69,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.6-7](episodes/ep6-7/) | 염색체의 끝은 어떻게 복사할까? | 6장 6.1 DNA 복제 | 2026-12-14 | [보기](https://www.instagram.com/p/Dg7MUOnGJYJ/) |
 | [EP.6-8](episodes/ep6-8/) | DNA는 왜 저절로 망가질까? | 6장 6.2 DNA 수선 | 2026-12-14 | [보기](https://www.instagram.com/p/Dg9BDR5Dy4p/) |
 | [EP.6-9](episodes/ep6-9/) | 망가진 DNA는 어떻게 고칠까? | 6장 6.2 DNA 수선 | 2026-12-15 | [보기](https://www.instagram.com/p/Dg9xG2oD_ll/) |
+| [EP.6-10](episodes/ep6-10/) | 두 가닥이 다 끊기면 어떻게 고칠까? | 6장 6.2 DNA 수선 | 2026-12-15 | [보기](https://www.instagram.com/p/Dg_l2XLjw_J/) |
 <!-- EPISODES -->
