@@ -71,4 +71,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.6-9](episodes/ep6-9/) | 망가진 DNA는 어떻게 고칠까? | 6장 6.2 DNA 수선 | 2026-12-15 | [보기](https://www.instagram.com/p/Dg9xG2oD_ll/) |
 | [EP.6-10](episodes/ep6-10/) | 두 가닥이 다 끊기면 어떻게 고칠까? | 6장 6.2 DNA 수선 | 2026-12-15 | [보기](https://www.instagram.com/p/Dg_l2XLjw_J/) |
 | [EP.6-11](episodes/ep6-11/) | 수선에 실패하면 무슨 일이 생길까? | 6장 6.2 DNA 수선 | 2026-12-16 | [보기](https://www.instagram.com/p/DhAV_53jxEF/) |
+| [EP.7-1](episodes/ep7-1/) | DNA의 정보는 어떻게 단백질이 될까? | 7장 7.1 DNA에서 RNA로 | 2026-12-16 | [보기](https://www.instagram.com/p/DhCKo8Jj6IJ/) |
 <!-- EPISODES -->
