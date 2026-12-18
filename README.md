@@ -73,4 +73,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.6-11](episodes/ep6-11/) | 수선에 실패하면 무슨 일이 생길까? | 6장 6.2 DNA 수선 | 2026-12-16 | [보기](https://www.instagram.com/p/DhAV_53jxEF/) |
 | [EP.7-1](episodes/ep7-1/) | DNA의 정보는 어떻게 단백질이 될까? | 7장 7.1 DNA에서 RNA로 | 2026-12-16 | [보기](https://www.instagram.com/p/DhCKo8Jj6IJ/) |
 | [EP.7-2](episodes/ep7-2/) | RNA 중합효소는 DNA를 어떻게 베껴 쓸까? | 7장 7.1 DNA에서 RNA로 | 2026-12-17 | [보기](https://www.instagram.com/p/DhC6sgXDxAc/) |
+| [EP.7-3](episodes/ep7-3/) | 전사는 어디서 시작하고 어디서 멈출까? | 7장 7.1 DNA에서 RNA로 | 2026-12-17 | [보기](https://www.instagram.com/p/DhEvcEfGw-A/) |
 <!-- EPISODES -->
