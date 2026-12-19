@@ -75,4 +75,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.7-2](episodes/ep7-2/) | RNA 중합효소는 DNA를 어떻게 베껴 쓸까? | 7장 7.1 DNA에서 RNA로 | 2026-12-17 | [보기](https://www.instagram.com/p/DhC6sgXDxAc/) |
 | [EP.7-3](episodes/ep7-3/) | 전사는 어디서 시작하고 어디서 멈출까? | 7장 7.1 DNA에서 RNA로 | 2026-12-17 | [보기](https://www.instagram.com/p/DhEvcEfGw-A/) |
 | [EP.7-4](episodes/ep7-4/) | 진핵세포의 전사는 왜 더 복잡할까? | 7장 7.1 DNA에서 RNA로 | 2026-12-18 | [보기](https://www.instagram.com/p/DhFfgcrm7vV/) |
+| [EP.7-5](episodes/ep7-5/) | mRNA는 핵을 나가기 전 어떤 준비를 할까? | 7장 7.1 DNA에서 RNA로 | 2026-12-18 | [보기](https://www.instagram.com/p/DhHUOoNlL1s/) |
 <!-- EPISODES -->
