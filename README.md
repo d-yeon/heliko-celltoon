@@ -77,4 +77,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.7-4](episodes/ep7-4/) | 진핵세포의 전사는 왜 더 복잡할까? | 7장 7.1 DNA에서 RNA로 | 2026-12-18 | [보기](https://www.instagram.com/p/DhFfgcrm7vV/) |
 | [EP.7-5](episodes/ep7-5/) | mRNA는 핵을 나가기 전 어떤 준비를 할까? | 7장 7.1 DNA에서 RNA로 | 2026-12-18 | [보기](https://www.instagram.com/p/DhHUOoNlL1s/) |
 | [EP.7-6](episodes/ep7-6/) | 인트론은 어떻게 잘려 나갈까? | 7장 7.1 DNA에서 RNA로 | 2026-12-19 | [보기](https://www.instagram.com/p/DhIEUgkD8xW/) |
+| [EP.7-7](episodes/ep7-7/) | mRNA는 어떻게 골라서 핵을 나갈까? | 7장 7.1 DNA에서 RNA로 | 2026-12-19 | [보기](https://www.instagram.com/p/DhJ5CGAG9yc/) |
 <!-- EPISODES -->
