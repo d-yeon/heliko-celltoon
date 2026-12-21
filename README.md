@@ -79,4 +79,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.7-6](episodes/ep7-6/) | 인트론은 어떻게 잘려 나갈까? | 7장 7.1 DNA에서 RNA로 | 2026-12-19 | [보기](https://www.instagram.com/p/DhIEUgkD8xW/) |
 | [EP.7-7](episodes/ep7-7/) | mRNA는 어떻게 골라서 핵을 나갈까? | 7장 7.1 DNA에서 RNA로 | 2026-12-19 | [보기](https://www.instagram.com/p/DhJ5CGAG9yc/) |
 | [EP.7-8](episodes/ep7-8/) | mRNA는 몇 글자씩 끊어 읽을까? | 7장 7.2 RNA에서 단백질로 | 2026-12-20 | [보기](https://www.instagram.com/p/DhKpHwgj_m-/) |
+| [EP.7-9](episodes/ep7-9/) | 64개 코돈의 뜻은 어떻게 알아냈을까? | 7장 7.2 RNA에서 단백질로 · 어떻게 알았을까: 유전 암호의 해독 | 2026-12-20 | [보기](https://www.instagram.com/p/DhMd1-tkp2h/) |
 <!-- EPISODES -->
