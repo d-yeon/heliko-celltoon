@@ -81,4 +81,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.7-8](episodes/ep7-8/) | mRNA는 몇 글자씩 끊어 읽을까? | 7장 7.2 RNA에서 단백질로 | 2026-12-20 | [보기](https://www.instagram.com/p/DhKpHwgj_m-/) |
 | [EP.7-9](episodes/ep7-9/) | 64개 코돈의 뜻은 어떻게 알아냈을까? | 7장 7.2 RNA에서 단백질로 · 어떻게 알았을까: 유전 암호의 해독 | 2026-12-20 | [보기](https://www.instagram.com/p/DhMd1-tkp2h/) |
 | [EP.7-10](episodes/ep7-10/) | 코돈과 아미노산은 누가 이어 줄까? | 7장 7.2 RNA에서 단백질로 | 2026-12-21 | [보기](https://www.instagram.com/p/DhNN8CwknmK/) |
+| [EP.7-11](episodes/ep7-11/) | 단백질 공장 라이보솜은 어떻게 돌아갈까? | 7장 7.2 RNA에서 단백질로 | 2026-12-21 | [보기](https://www.instagram.com/p/DhPCoh0EpaC/) |
 <!-- EPISODES -->
