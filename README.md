@@ -84,4 +84,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.7-11](episodes/ep7-11/) | 단백질 공장 라이보솜은 어떻게 돌아갈까? | 7장 7.2 RNA에서 단백질로 | 2026-12-21 | [보기](https://www.instagram.com/p/DhPCoh0EpaC/) |
 | [EP.7-12](episodes/ep7-12/) | 번역은 어디서 시작하고 어디서 멈출까? | 7장 7.2 RNA에서 단백질로 | 2026-12-22 | [보기](https://www.instagram.com/p/DhPywFCj1tX/) |
 | [EP.7-13](episodes/ep7-13/) | 항생제는 어떻게 세균의 라이보솜만 노릴까? | 7장 7.2 RNA에서 단백질로 | 2026-12-22 | [보기](https://www.instagram.com/p/DhRnc9RjVeU/) |
+| [EP.7-14](episodes/ep7-14/) | 생명의 첫 분자는 RNA였을까? | 7장 7.3 RNA와 생명의 기원 | 2026-12-23 | [보기](https://www.instagram.com/p/DhSXi-BATMc/) |
 <!-- EPISODES -->
