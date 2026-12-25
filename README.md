@@ -87,4 +87,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.7-14](episodes/ep7-14/) | 생명의 첫 분자는 RNA였을까? | 7장 7.3 RNA와 생명의 기원 | 2026-12-23 | [보기](https://www.instagram.com/p/DhSXi-BATMc/) |
 | [EP.8-1](episodes/ep8-1/) | 신경세포와 간세포는 정말 같은 DNA일까? | 8장 8.1 유전자 발현에 대한 개요 | 2026-12-23 | [보기](https://www.instagram.com/p/DhUMRATnyy4/) |
 | [EP.8-2](episodes/ep8-2/) | 전사인자는 DNA의 어디를 알아볼까? | 8장 8.2 전사는 어떻게 조절되는가 | 2026-12-24 | [보기](https://www.instagram.com/p/DhU8UFsn8o5/) |
+| [EP.8-3](episodes/ep8-3/) | 대장균은 트립토판을 언제 만들까? | 8장 8.2 전사는 어떻게 조절되는가 | 2026-12-24 | [보기](https://www.instagram.com/p/DhWxCGrgZE4/) |
 <!-- EPISODES -->
