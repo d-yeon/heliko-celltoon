@@ -90,4 +90,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.8-3](episodes/ep8-3/) | 대장균은 트립토판을 언제 만들까? | 8장 8.2 전사는 어떻게 조절되는가 | 2026-12-24 | [보기](https://www.instagram.com/p/DhWxCGrgZE4/) |
 | [EP.8-4](episodes/ep8-4/) | Lac 오페론은 언제 켜질까? | 8장 8.2 전사는 어떻게 조절되는가 | 2026-12-29 | [보기](https://www.instagram.com/p/DhhEPCKn8-o/) |
 | [EP.8-5](episodes/ep8-5/) | 멀리 떨어진 스위치가 어떻게 유전자를 켤까? | 8장 8.2 전사는 어떻게 조절되는가 | 2026-12-29 | [보기](https://www.instagram.com/p/Dhh0S5tnzTy/) |
+| [EP.8-6](episodes/ep8-6/) | 전사인자 '위원회'는 어떻게 줄무늬를 그릴까? | 8장 8.3 특정 세포 유형의 형성 | 2026-12-31 | [보기](https://www.instagram.com/p/DhmNzvMgbwE/) |
 <!-- EPISODES -->
