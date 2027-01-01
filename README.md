@@ -92,4 +92,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.8-5](episodes/ep8-5/) | 멀리 떨어진 스위치가 어떻게 유전자를 켤까? | 8장 8.2 전사는 어떻게 조절되는가 | 2026-12-29 | [보기](https://www.instagram.com/p/Dhh0S5tnzTy/) |
 | [EP.8-6](episodes/ep8-6/) | 전사인자 '위원회'는 어떻게 줄무늬를 그릴까? | 8장 8.3 특정 세포 유형의 형성 | 2026-12-31 | [보기](https://www.instagram.com/p/DhmNzvMgbwE/) |
 | [EP.8-7](episodes/ep8-7/) | 전사인자 하나로 눈 하나를 만들 수 있을까? | 8장 8.3 특정 세포 유형의 형성 | 2026-12-31 | [보기](https://www.instagram.com/p/Dhm95ZhARkU/) |
+| [EP.8-8](episodes/ep8-8/) | 피부세포를 근육세포로 바꿀 수 있을까? | 8장 8.3 특정 세포 유형의 형성 | 2027-01-01 | [보기](https://www.instagram.com/p/DhoykA-lP6L/) |
 <!-- EPISODES -->
