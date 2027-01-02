@@ -95,4 +95,5 @@ DNA 캐릭터 **헬리코**와 함께 세포생물학 교과서(「필수세포�
 | [EP.8-8](episodes/ep8-8/) | 피부세포를 근육세포로 바꿀 수 있을까? | 8장 8.3 특정 세포 유형의 형성 | 2027-01-01 | [보기](https://www.instagram.com/p/DhoykA-lP6L/) |
 | [EP.8-9](episodes/ep8-9/) | mRNA가 있어도 단백질이 안 생길 수 있을까? | 8장 8.4 전사후 조절 | 2027-01-01 | [보기](https://www.instagram.com/p/DhpipkxAUhH/) |
 | [EP.8-10](episodes/ep8-10/) | 세포는 바이러스 RNA를 어떻게 잘라낼까? | 8장 8.4 전사후 조절 | 2027-01-02 | [보기](https://www.instagram.com/p/DhrXYLOgYQ2/) |
+| [EP.9-1](episodes/ep9-1/) | 진화는 발명가일까, 수선가일까? | 9장 9.1 유전적 변이의 생성 | 2027-01-02 | [보기](https://www.instagram.com/p/DhsHcCLgfLD/) |
 <!-- EPISODES -->
